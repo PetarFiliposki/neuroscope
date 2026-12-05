@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+**/node_modules/
+frontend/dist/
+.env
+.idea/
+
+data/embeddings/uk_embeddings.npy
+data/processed/cleaned_uk.csv
+data/processed/clustered_uk.csv
+data/processed/preprocessed_uk.csv
+data/raw/data_uk.csv
+data/processed/anomaly_visualizations/
